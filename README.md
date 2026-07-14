@@ -1,1 +1,0 @@
-# bist-pattern-analyzerkaplan
